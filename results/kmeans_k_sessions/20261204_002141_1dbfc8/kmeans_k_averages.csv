@@ -1,0 +1,4 @@
+dataset_size,k,mode,workers,mean_time_s,mean_inertia,mean_iterations,all_correct
+10000,4,dask,4,2.6106375333377705,857438.9010768562,17.0,True
+10000,4,multicore,4,1.3295124666619813,857438.9010768562,17.0,True
+10000,4,sequential,1,0.04493206666666083,857438.9010768562,17.0,True

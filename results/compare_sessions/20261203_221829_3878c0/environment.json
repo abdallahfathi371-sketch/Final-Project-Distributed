@@ -1,0 +1,18 @@
+{
+  "run_id": "20261203_221829_3878c0",
+  "timestamp": "2026-12-03T22:18:43",
+  "python": "3.13.4",
+  "problem": "Graph Processing",
+  "algorithm": "bfs",
+  "size": 10000,
+  "workers": 2,
+  "chunk": 1000,
+  "repeats": 3,
+  "seed": 42,
+  "scheduling": "dynamic",
+  "modes": [
+    "sequential",
+    "multicore",
+    "dask"
+  ]
+}
